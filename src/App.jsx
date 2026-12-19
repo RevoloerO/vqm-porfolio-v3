@@ -1,5 +1,6 @@
 
 import {SiGmail, SiLinkedin, SiGithub} from "react-icons/si"
+import vqmLogo from './css/VQM-logo.png'
 
 const VqmLogo = () =>{
   return(
@@ -61,7 +62,7 @@ const Banner = () =>{
 
       </div>
       <div className="footer">
-        <img src={require('./css/VQM-logo.png')} alt="vqm-logo-img" id="footer-img"/>
+        <img src={vqmLogo} alt="vqm-logo-img" id="footer-img"/>
       </div>
     </div>
   )
